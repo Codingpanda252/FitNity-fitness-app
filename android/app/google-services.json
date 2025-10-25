@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "967573194759",
+    "project_id": "hackathon-dvbazf",
+    "storage_bucket": "hackathon-dvbazf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967573194759:android:a3829a8567dafe95c482a2",
+        "android_client_info": {
+          "package_name": "com.mycompany.hackathon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "967573194759-oip347gqcon9vua7opcdpbugroqm6tnt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJgu2K_5VJOWCCwFbXgyWDpeh8rjMMdh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "967573194759-oip347gqcon9vua7opcdpbugroqm6tnt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "967573194759-ia59vr7uc09lg8djpmon2o3ebpp11hev.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.hackathon"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

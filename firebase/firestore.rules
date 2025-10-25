@@ -1,0 +1,67 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{document} {
+      allow create: if request.auth.uid == document;
+      allow read: if request.auth.uid == document;
+      allow write: if request.auth.uid == document;
+      allow delete: if request.auth.uid == document;
+    }
+
+    match /diaries/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Daily_reflections/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Medicine/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Treasure/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Routines/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Mood/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /Gratidue_Jar/{document} {
+      allow create: if true;
+      allow read: if request.auth.uid == resource.data.owner;
+      allow write: if false;
+      allow delete: if false;
+    }
+
+    match /waterReminder/{document} {
+      allow create: if true;
+      allow read: if true;
+      allow write: if false;
+      allow delete: if false;
+    }
+  }
+}
